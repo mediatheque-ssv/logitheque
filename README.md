@@ -1,6 +1,6 @@
 # Logithèque
 
-Page qui rassemble les outils numériques faits maison pour l'équipe de la médiathèque de Servon-sur-Vilaine : Pixo, PawDF, Vidéixo, Battle Pic, Mixo, Suivixo, Servolec, Planning bénévoles et Mini-b.
+Page qui rassemble les outils numériques faits maison pour l'équipe de la médiathèque de Servon-sur-Vilaine : Pixo, PawDF, Vidéixo, Battle Pic, Mixo, Suivixo, SUPREMDIV, Servolec, Planning bénévoles et Mini-b.
 
 **Site :** https://mediatheque-ssv.github.io/logitheque/
 
